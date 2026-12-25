@@ -1,0 +1,380 @@
+:root {
+  --bg-cream: #FBF9F2;
+  --navy: #0B1F5B;
+  --text-dark: #1E293B;
+  --border-color: #CBD5E1;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: var(--bg-cream);
+  color: var(--text-dark);
+  line-height: 1.5;
+}
+
+.container {
+  max-width: 1020px;
+  margin: 0 auto;
+  padding: 36px 20px;
+}
+
+.full-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 40px;
+  background: #FFFFFF;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #E2E8F0;
+}
+
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+  font-size: 0.95rem;
+  color: var(--navy);
+}
+
+.nav-links a {
+  margin-left: 24px;
+  text-decoration: none;
+  color: #64748B;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: var(--navy);
+}
+
+/* Hero */
+.hero {
+  padding-top: 30px;
+  padding-bottom: 10px;
+}
+
+.hero-img {
+  max-width: 880px;
+  margin: 0 auto;
+}
+
+/* Profil Pop-out (Kepala & lengan keluar dari frame) */
+.profile-section {
+  display: grid;
+  grid-template-columns: 310px 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.photo-popout-wrap {
+  position: relative;
+  width: 280px;
+  height: 360px;
+  margin: 0 auto;
+  overflow: visible;
+}
+
+.profil-bg {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 260px;
+  height: auto;
+  display: block;
+  z-index: 1;
+}
+
+.profile-img-pop {
+  position: absolute;
+  bottom: 2px;
+  left: 52%;
+  transform: translateX(-50%);
+  height: 385px;
+  width: auto;
+  object-fit: contain;
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* Grid 3 Kartu */
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.mac-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(11, 31, 91, 0.08);
+  transition: transform 0.25s ease;
+}
+
+.mac-card img:hover {
+  transform: translateY(-4px);
+}
+
+/* Brands & Interest */
+.brands-interest-section {
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+/* Folder Cuplikan Live (Klik-able) */
+.live-section {
+  text-align: center;
+  padding-top: 20px;
+  padding-bottom: 40px;
+}
+
+.folder-btn {
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  width: 100%;
+  max-width: 780px;
+  transition: transform 0.25s ease;
+}
+
+.folder-btn:hover {
+  transform: scale(1.02);
+}
+
+/* Window & Modal Carousel HP */
+.mac-window {
+  background: #FFFFFF;
+  border: 1.5px solid var(--border-color);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(11, 31, 91, 0.08);
+}
+
+.mac-header {
+  background: #F1F5F9;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.dot { width: 10px; height: 10px; border-radius: 50%; }
+.red { background: #FF5F56; }
+.yellow { background: #FFBD2E; }
+.green { background: #27C93F; }
+
+.win-title {
+  margin-left: 8px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.65);
+  backdrop-filter: blur(4px);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  z-index: 200;
+}
+
+.modal-overlay.active {
+  display: flex;
+}
+
+.modal-content {
+  width: 100%;
+  max-width: 860px;
+}
+
+.modal-header-bar {
+  justify-content: space-between;
+}
+
+.btn-back {
+  background: #E2E8F0;
+  color: var(--navy);
+  border: none;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.carousel-stage {
+  position: relative;
+  height: 480px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  background: var(--bg-cream);
+}
+
+.phone-frame {
+  position: absolute;
+  width: 208px;
+  height: 416px;
+  border: 7px solid #0F172A;
+  border-radius: 34px;
+  z-index: 10;
+  pointer-events: none;
+  box-shadow: 0 22px 45px rgba(0, 0, 0, 0.25);
+}
+
+.phone-frame::before {
+  content: '';
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 62px;
+  height: 16px;
+  background: #0F172A;
+  border-radius: 10px;
+}
+
+.carousel-track {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.slide {
+  position: absolute;
+  width: 194px;
+  height: 402px;
+  border-radius: 28px;
+  overflow: hidden;
+  cursor: pointer;
+  background: #FFFFFF;
+  transition: transform 0.6s cubic-bezier(0.25, 0.8, 0.25, 1),
+              opacity 0.6s ease,
+              filter 0.6s ease;
+  box-shadow: 0 10px 25px rgba(11, 31, 91, 0.14);
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.sticker {
+  position: absolute;
+  top: 26px;
+  background: #CBD5E1;
+  color: #1E293B;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  z-index: 12;
+}
+
+.sticker-left { left: 26px; transform: rotate(-18deg); }
+.sticker-right { right: 26px; transform: rotate(18deg); }
+
+.modal-corner-box {
+  position: absolute;
+  bottom: 18px;
+  left: 24px;
+  width: 62px;
+  z-index: 12;
+}
+
+.modal-corner-bag {
+  position: absolute;
+  bottom: 18px;
+  right: 24px;
+  width: 62px;
+  z-index: 12;
+}
+
+/* Contact */
+.contact-body {
+  padding: 36px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.contact-body h2 {
+  color: var(--navy);
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.contact-links {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: var(--text-dark);
+  transition: transform 0.2s;
+}
+
+.contact-item:hover {
+  transform: translateX(4px);
+}
+
+.contact-item img {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+}
+
+.contact-item div {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.9rem;
+}
+
+.contact-item span {
+  color: #64748B;
+  font-size: 0.82rem;
+}
+
+@media (max-width: 768px) {
+  .profile-section,
+  .grid-3 { grid-template-columns: 1fr; }
+  .navbar { padding: 14px 20px; }
+  .nav-links a { margin-left: 12px; font-size: 0.82rem; }
+}

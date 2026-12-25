@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio — Hera Ardyana Putri</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-brand">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="#64748B" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 12C14.7614 12 17 9.76142 17 7C17 4.23858 14.7614 2 12 2C9.23858 2 7 4.23858 7 7C7 9.76142 9.23858 12 12 12Z"/>
+        <path d="M12.0002 14.5C6.99016 14.5 2.91016 17.86 2.91016 22C2.91016 22.28 3.13016 22.5 3.41016 22.5H20.5902C20.8702 22.5 21.0902 22.28 21.0902 22C21.0902 17.86 17.0102 14.5 12.0002 14.5Z"/>
+      </svg>
+      <span>Hera Ardyana Putri</span>
+    </div>
+    <nav class="nav-links">
+      <a href="#profil">Profil</a>
+      <a href="#pengalaman">Pengalaman</a>
+      <a href="#cuplikan">Karya</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="container hero">
+    <img src="asset/hero-title.png" class="full-img hero-img" alt="PORTOFOLIO Live Host & Content Creator">
+  </section>
+
+  <!-- Profil Diri (Foto Pop-out + Teks Figma utuh) -->
+  <section id="profil" class="container profile-section">
+    <div class="photo-popout-wrap">
+      <img src="asset/profil-bg.png" class="profil-bg" alt="Background Frame">
+      <img src="asset/profil.png" class="profile-img-pop" alt="Hera Ardyana Putri">
+    </div>
+
+    <div class="profile-teks-wrap">
+      <img src="asset/profil-teks.png" class="full-img" alt="Profil Diri Hera Ardyana Putri">
+    </div>
+  </section>
+
+  <!-- Pengalaman, Skill, Kategori Produk -->
+  <section id="pengalaman" class="container grid-3">
+    <div class="mac-card">
+      <img src="asset/pengalaman.png" alt="Pengalaman">
+    </div>
+    <div class="mac-card">
+      <img src="asset/skill.png" alt="Skill">
+    </div>
+    <div class="mac-card">
+      <img src="asset/kategori-produk.png" alt="Kategori Produk">
+    </div>
+  </section>
+
+  <!-- Brands I've Worked With & Interest -->
+  <section class="container brands-interest-section">
+    <img src="asset/brands-interest.png" class="full-img" alt="Brands I've Worked With & Interest">
+  </section>
+
+  <!-- Cuplikan Live (Klik seluruh folder untuk buka modal Carousel HP) -->
+  <section id="cuplikan" class="container live-section">
+    <button type="button" class="folder-btn" id="openLiveModal" aria-label="Buka Cuplikan Live">
+      <img src="asset/folder-live.png" class="full-img folder-img" alt="Cuplikan Live Highlights">
+    </button>
+  </section>
+
+  <!-- Modal / Halaman Cuplikan Live (Carousel HP) -->
+  <div class="modal-overlay" id="liveModal">
+    <div class="mac-window modal-content">
+      <div class="mac-header modal-header-bar">
+        <button class="btn-back" id="closeLiveModal">&larr; Kembali</button>
+        <span class="win-title">Cuplikan Live</span>
+        <span style="width:70px;"></span>
+      </div>
+
+      <div class="carousel-stage">
+        <span class="sticker sticker-left">Spill Dong Kak</span>
+        <span class="sticker sticker-right">Udah Checkout</span>
+        <img src="asset/stiker-paket.png" class="modal-corner-box" alt="Paket">
+        <img src="asset/stiker-belanja.png" class="modal-corner-bag" alt="Belanja">
+
+        <div class="phone-frame"></div>
+
+        <div class="carousel-track">
+          <div class="slide"><img src="asset/cuplikan-1.jpeg" alt="Cuplikan Live 1"></div>
+          <div class="slide"><img src="asset/cuplikan-2.jpeg" alt="Cuplikan Live 2"></div>
+          <div class="slide"><img src="asset/cuplikan-3.jpeg" alt="Cuplikan Live 3"></div>
+          <div class="slide"><img src="asset/cuplikan-4.jpeg" alt="Cuplikan Live 4"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Kontak -->
+  <section id="kontak" class="container">
+    <div class="mac-window contact-card">
+      <div class="mac-header">
+        <span class="dot red"></span>
+        <span class="dot yellow"></span>
+        <span class="dot green"></span>
+        <span class="win-title">Kontak</span>
+      </div>
+      <div class="contact-body">
+        <h2>Mari Bekerja Sama</h2>
+        <div class="contact-links">
+          <a href="mailto:Ardyanstrak@Gmail.Com" class="contact-item">
+            <img src="asset/ikon-email.png" alt="Email">
+            <div>
+              <strong>Email</strong>
+              <span>Ardyanstrak@Gmail.Com</span>
+            </div>
+          </a>
+          <a href="https://wa.me/6285697260251" target="_blank" class="contact-item">
+            <img src="asset/ikon-wa.png" alt="WhatsApp">
+            <div>
+              <strong>WhatsApp</strong>
+              <span>085697260251</span>
+            </div>
+          </a>
+          <a href="https://www.linkedin.com" target="_blank" class="contact-item">
+            <img src="asset/ikon-linkedin.png" alt="LinkedIn">
+            <div>
+              <strong>LinkedIn</strong>
+              <span>Herra Ardiana Putri</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
